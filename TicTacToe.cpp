@@ -118,11 +118,11 @@ int get_user_input()
 }
 
 // TODO:
-// [ ]: Implement game loop
+// [x]: Implement game loop
 //  [x]: Implement the player turns
 //  [x]: Implement marking the board
 //  [x]: Declare a 2D Array that represents the board to get all of the win conditions
-//  [ ]: Implement the win conditions
+//  [x]: Implement the win conditions
 
 int main()
 {
